@@ -135,7 +135,7 @@ src/
                          -> 05 Label Studio JSON -> segments -> 06 release annotations
   models/benchmark_binary.py
   evaluation/            report.py, visualize_dataset.py, dataset_figures.py
-notebooks/               binary transformer fine-tuning (outputs stripped)
+notebooks/               data_collection_instagram_pipeline.ipynb (scraping) + binary transformer fine-tuning
 ```
 
 ## Collection & annotation pipeline
