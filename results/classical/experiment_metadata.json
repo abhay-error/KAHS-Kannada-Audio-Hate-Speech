@@ -1,0 +1,21 @@
+{
+    "experiment_name": "Kannada Binary Hate Speech Detection",
+    "experiment_id": "20261103_102440",
+    "task": "Binary Audio Classification",
+    "classes": {
+        "0": "Neutral",
+        "1": "Hate Speech (Offensive + Hate Speech)"
+    },
+    "sample_rate": 16000,
+    "maximum_audio_duration": 10,
+    "seed": 42,
+    "test_size": 0.2,
+    "validation_size": 0.1,
+    "batch_size": 4,
+    "epochs": 5,
+    "learning_rate": 2e-05,
+    "device": "cpu",
+    "gpu": "CPU",
+    "python_version": "3.14.6",
+    "pytorch_version": "2.15.0+cpu"
+}

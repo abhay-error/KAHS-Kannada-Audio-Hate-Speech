@@ -1,0 +1,61 @@
+file,label,source_mp3,start,end,duration,original_label,normalized_label,binary_label
+seg_000265.wav,Neutral,125.mp3,0.148,119.542,119.394,Neutral,neutral,0
+seg_000107.wav,Neutral,47.mp3,0.024,7.78,7.756,Neutral,neutral,0
+seg_000072.wav,Neutral,31.mp3,15.339,25.701,10.362,Neutral,neutral,0
+seg_000204.wav,Neutral,83.mp3,0.0,74.979,74.979,Neutral,neutral,0
+seg_000079.wav,Neutral,32.mp3,0.109,91.465,91.356,Neutral,neutral,0
+seg_000300.wav,Neutral,155.mp3,0.046,15.025,14.979,Neutral,neutral,0
+seg_000084.wav,Neutral,36.mp3,0.0,39.28,39.28,Neutral,neutral,0
+seg_000198.wav,Hate speech,79.mp3,46.09,49.027,2.938,Hate speech,hate speech,1
+seg_000268.wav,Neutral,125.mp3,125.904,128.567,2.663,Neutral,neutral,0
+seg_000153.wav,Neutral,67.mp3,1.329,4.067,2.738,Neutral,neutral,0
+seg_000272.wav,Hate speech,127.mp3,88.971,91.79,2.819,Hate speech,hate speech,1
+seg_000176.wav,Hate speech,75.mp3,27.755,32.619,4.864,Hate speech,hate speech,1
+seg_000223.wav,Offensive,98.mp3,14.429,16.18,1.751,Offensive,offensive,1
+seg_000252.wav,Neutral,117.mp3,0.056,1.107,1.051,Neutral,neutral,0
+seg_000201.wav,Hate speech,79.mp3,58.668,62.707,4.04,Hate speech,hate speech,1
+seg_000211.wav,Hate speech,91.mp3,8.585,10.919,2.334,Hate speech,hate speech,1
+seg_000225.wav,Offensive,98.mp3,26.546,28.227,1.681,Offensive,offensive,1
+seg_000060.wav,Hate speech,30.mp3,5.522,6.934,1.412,Hate speech,hate speech,1
+seg_000278.wav,Neutral,131.mp3,0.295,95.969,95.675,Neutral,neutral,0
+seg_000174.wav,Neutral,75.mp3,8.012,14.211,6.199,Neutral,neutral,0
+seg_000029.wav,Neutral,14.mp3,0.0,60.771,60.771,Neutral,neutral,0
+seg_000254.wav,Neutral,117.mp3,9.778,12.834,3.056,Neutral,neutral,0
+seg_000094.wav,Neutral,37.mp3,31.351,37.92,6.569,Neutral,neutral,0
+seg_000286.wav,Neutral,137.mp3,56.268,75.722,19.454,Neutral,neutral,0
+seg_000239.wav,Neutral,104.mp3,0.063,20.505,20.442,Neutral,neutral,0
+seg_000082.wav,Neutral,35.mp3,0.0,42.349,42.349,Neutral,neutral,0
+seg_000230.wav,Neutral,98.mp3,9.175,14.359,5.183,Neutral,neutral,0
+seg_000043.wav,Hate speech,25.mp3,19.756,21.97,2.214,Hate speech,hate speech,1
+seg_000257.wav,Hate speech,117.mp3,40.432,41.435,1.002,Hate speech,hate speech,1
+seg_000030.wav,Neutral,15.mp3,0.0,167.736,167.736,Neutral,neutral,0
+seg_000146.wav,Neutral,66.mp3,18.148,22.905,4.757,Neutral,neutral,0
+seg_000159.wav,Neutral,71.mp3,0.0,43.041,43.041,Neutral,neutral,0
+seg_000295.wav,Neutral,150.mp3,0.192,62.486,62.294,Neutral,neutral,0
+seg_000171.wav,Hate speech,75.mp3,5.532,7.726,2.194,Hate speech,hate speech,1
+seg_000022.wav,Neutral,10.mp3,0.0,33.828,33.828,Neutral,neutral,0
+seg_000061.wav,Offensive,30.mp3,8.839,9.339,0.501,Offensive,offensive,1
+seg_000141.wav,Hate speech,66.mp3,9.301,10.839,1.537,Hate speech,hate speech,1
+seg_000050.wav,Neutral,28.mp3,0.0,11.42,11.42,Neutral,neutral,0
+seg_000122.wav,Hate speech,55.mp3,61.295,62.934,1.638,Hate speech,hate speech,1
+seg_000003.wav,Neutral,1.mp3,20.478,24.064,3.585,Neutral,neutral,0
+seg_000284.wav,Hate speech,137.mp3,52.78,56.036,3.255,Hate speech,hate speech,1
+seg_000236.wav,Neutral,100.mp3,0.092,29.839,29.747,Neutral,neutral,0
+seg_000290.wav,Neutral,145.mp3,0.079,76.929,76.85,Neutral,neutral,0
+seg_000129.wav,Neutral,56.mp3,121.908,129.606,7.698,Neutral,neutral,0
+seg_000150.wav,Neutral,66.mp3,41.665,70.338,28.673,Neutral,neutral,0
+seg_000280.wav,Neutral,137.mp3,0.233,37.745,37.512,Neutral,neutral,0
+seg_000199.wav,Neutral,79.mp3,37.551,46.09,8.538,Neutral,neutral,0
+seg_000168.wav,Hate speech,74.mp3,58.966,61.853,2.887,Hate speech,hate speech,1
+seg_000130.wav,Neutral,57.mp3,0.0,12.34,12.34,Neutral,neutral,0
+seg_000104.wav,Hate speech,46.mp3,1.752,2.578,0.827,Hate speech,hate speech,1
+seg_000068.wav,Neutral,30.mp3,37.178,52.821,15.643,Neutral,neutral,0
+seg_000157.wav,Neutral,69.mp3,0.06,58.678,58.618,Neutral,neutral,0
+seg_000292.wav,Hate speech,146.mp3,65.278,66.712,1.434,Hate speech,hate speech,1
+seg_000077.wav,Neutral,31.mp3,42.835,48.465,5.63,Neutral,neutral,0
+seg_000221.wav,Neutral,96.mp3,0.111,36.155,36.044,Neutral,neutral,0
+seg_000184.wav,Neutral,75.mp3,52.743,59.515,6.772,Neutral,neutral,0
+seg_000136.wav,Neutral,61.mp3,35.188,38.394,3.206,Neutral,neutral,0
+seg_000075.wav,Offensive,31.mp3,66.252,67.557,1.305,Offensive,offensive,1
+seg_000195.wav,Neutral,79.mp3,7.253,28.921,21.668,Neutral,neutral,0
+seg_000103.wav,Neutral,45.mp3,0.0,5.043,5.043,Neutral,neutral,0

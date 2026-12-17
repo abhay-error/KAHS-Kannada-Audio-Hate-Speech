@@ -1,0 +1,12 @@
+{
+    "model": "MLP",
+    "accuracy": 0.9,
+    "macro_precision": 0.8777908343125735,
+    "macro_recall": 0.9127086007702182,
+    "macro_f1": 0.8901098901098901,
+    "weighted_f1": 0.9021978021978022,
+    "neutral_f1": 0.9230769230769231,
+    "hate_speech_f1": 0.8571428571428571,
+    "training_time_seconds": 0.2597837448120117,
+    "inference_time_seconds": 0.0009157657623291016
+}

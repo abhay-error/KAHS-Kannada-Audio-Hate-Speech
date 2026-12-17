@@ -1,0 +1,301 @@
+audio_path,original_label,label,recording,duration,split
+seg_000009.wav,Neutral,0,4.mp3,26.185,train
+seg_000010.wav,Hate speech,1,5.mp3,1.566,train
+seg_000011.wav,Hate speech,1,5.mp3,5.242,train
+seg_000012.wav,Hate speech,1,5.mp3,6.127,train
+seg_000013.wav,Neutral,0,5.mp3,20.969,train
+seg_000014.wav,Neutral,0,5.mp3,19.131,train
+seg_000015.wav,Neutral,0,5.mp3,3.881,train
+seg_000016.wav,Neutral,0,8.mp3,42.234,train
+seg_000017.wav,Neutral,0,9.mp3,40.831,train
+seg_000018.wav,Hate speech,1,9.mp3,2.005,train
+seg_000019.wav,Neutral,0,9.mp3,19.092,train
+seg_000020.wav,Neutral,0,9.mp3,4.893,train
+seg_000024.wav,Hate speech,1,11.mp3,1.249,train
+seg_000025.wav,Neutral,0,11.mp3,23.699,train
+seg_000026.wav,Neutral,0,11.mp3,7.574,train
+seg_000027.wav,Neutral,0,12.mp3,32.03,train
+seg_000029.wav,Neutral,0,14.mp3,60.771,train
+seg_000031.wav,Neutral,0,16.mp3,52.827,train
+seg_000032.wav,Neutral,0,17.mp3,114.917,train
+seg_000033.wav,Neutral,0,18.mp3,32.027,train
+seg_000034.wav,Neutral,0,19.mp3,86.521,train
+seg_000035.wav,Neutral,0,20.mp3,91.293,train
+seg_000036.wav,Hate speech,1,21.mp3,1.377,train
+seg_000037.wav,Neutral,0,21.mp3,8.87,train
+seg_000038.wav,Neutral,0,21.mp3,1.783,train
+seg_000039.wav,Neutral,0,22.mp3,90.49,train
+seg_000040.wav,Neutral,0,23.mp3,79.671,train
+seg_000041.wav,Neutral,0,24.mp3,27.994,train
+seg_000042.wav,Hate speech,1,25.mp3,1.945,train
+seg_000043.wav,Hate speech,1,25.mp3,2.214,train
+seg_000044.wav,Neutral,0,25.mp3,5.87,train
+seg_000045.wav,Neutral,0,25.mp3,5.769,train
+seg_000046.wav,Neutral,0,25.mp3,11.807,train
+seg_000047.wav,Neutral,0,26.mp3,52.069,train
+seg_000048.wav,Neutral,0,27.mp3,27.082,train
+seg_000049.wav,Hate speech,1,28.mp3,3.31,train
+seg_000050.wav,Neutral,0,28.mp3,11.42,train
+seg_000051.wav,Neutral,0,28.mp3,11.0,train
+seg_000052.wav,Hate speech,1,28.mp3,0.72,train
+seg_000053.wav,Hate speech,1,28.mp3,0.554,train
+seg_000054.wav,Hate speech,1,28.mp3,0.63,train
+seg_000055.wav,Neutral,0,28.mp3,14.32,train
+seg_000056.wav,Neutral,0,28.mp3,4.355,train
+seg_000057.wav,Neutral,0,28.mp3,13.096,train
+seg_000058.wav,Neutral,0,28.mp3,593.036,train
+seg_000060.wav,Hate speech,1,30.mp3,1.412,train
+seg_000061.wav,Offensive,1,30.mp3,0.501,train
+seg_000062.wav,Offensive,1,30.mp3,1.409,train
+seg_000063.wav,Hate speech,1,30.mp3,2.36,train
+seg_000064.wav,Neutral,0,30.mp3,1.466,train
+seg_000065.wav,Neutral,0,30.mp3,5.688,train
+seg_000066.wav,Neutral,0,30.mp3,1.625,train
+seg_000067.wav,Neutral,0,30.mp3,25.937,train
+seg_000068.wav,Neutral,0,30.mp3,15.643,train
+seg_000069.wav,Neutral,0,31.mp3,12.483,train
+seg_000070.wav,Hate speech,1,31.mp3,2.448,train
+seg_000071.wav,Hate speech,1,31.mp3,1.142,train
+seg_000072.wav,Neutral,0,31.mp3,10.362,train
+seg_000073.wav,Hate speech,1,31.mp3,3.1,train
+seg_000074.wav,Hate speech,1,31.mp3,4.977,train
+seg_000075.wav,Offensive,1,31.mp3,1.305,train
+seg_000076.wav,Neutral,0,31.mp3,12.239,train
+seg_000077.wav,Neutral,0,31.mp3,5.63,train
+seg_000078.wav,Neutral,0,31.mp3,12.728,train
+seg_000079.wav,Neutral,0,32.mp3,91.356,train
+seg_000081.wav,Neutral,0,34.mp3,55.985,train
+seg_000082.wav,Neutral,0,35.mp3,42.349,train
+seg_000083.wav,Offensive,1,35.mp3,1.143,train
+seg_000084.wav,Neutral,0,36.mp3,39.28,train
+seg_000085.wav,Hate speech,1,36.mp3,2.185,train
+seg_000086.wav,Neutral,0,36.mp3,4.658,train
+seg_000087.wav,Hate speech,1,36.mp3,1.898,train
+seg_000096.wav,Neutral,0,39.mp3,5.505,train
+seg_000097.wav,Neutral,0,40.mp3,44.031,train
+seg_000098.wav,Neutral,0,41.mp3,152.38,train
+seg_000099.wav,Neutral,0,42.mp3,79.852,train
+seg_000100.wav,Neutral,0,43.mp3,37.594,train
+seg_000101.wav,Neutral,0,44.mp3,3.54,train
+seg_000102.wav,Hate speech,1,44.mp3,3.934,train
+seg_000103.wav,Neutral,0,45.mp3,5.043,train
+seg_000104.wav,Hate speech,1,46.mp3,0.827,train
+seg_000105.wav,Neutral,0,46.mp3,61.118,train
+seg_000106.wav,Neutral,0,46.mp3,1.731,train
+seg_000107.wav,Neutral,0,47.mp3,7.756,train
+seg_000111.wav,Neutral,0,50.mp3,50.347,train
+seg_000112.wav,Hate speech,1,50.mp3,2.441,train
+seg_000113.wav,Neutral,0,50.mp3,14.783,train
+seg_000115.wav,Neutral,0,52.mp3,88.08,train
+seg_000117.wav,Hate speech,1,54.mp3,2.007,train
+seg_000118.wav,Neutral,0,54.mp3,46.765,train
+seg_000119.wav,Hate speech,1,55.mp3,2.799,train
+seg_000120.wav,Hate speech,1,55.mp3,6.553,train
+seg_000121.wav,Neutral,0,55.mp3,37.473,train
+seg_000122.wav,Hate speech,1,55.mp3,1.638,train
+seg_000123.wav,Neutral,0,55.mp3,3.481,train
+seg_000124.wav,Neutral,0,55.mp3,14.266,train
+seg_000130.wav,Neutral,0,57.mp3,12.34,train
+seg_000131.wav,Neutral,0,58.mp3,62.747,train
+seg_000138.wav,Neutral,0,62.mp3,92.301,train
+seg_000139.wav,Neutral,0,64.mp3,62.718,train
+seg_000140.wav,Neutral,0,65.mp3,65.813,train
+seg_000141.wav,Hate speech,1,66.mp3,1.537,train
+seg_000142.wav,Neutral,0,66.mp3,9.455,train
+seg_000143.wav,Hate speech,1,66.mp3,4.459,train
+seg_000144.wav,Hate speech,1,66.mp3,2.844,train
+seg_000145.wav,Neutral,0,66.mp3,2.832,train
+seg_000146.wav,Neutral,0,66.mp3,4.757,train
+seg_000147.wav,Hate speech,1,66.mp3,0.751,train
+seg_000148.wav,Neutral,0,66.mp3,15.017,train
+seg_000149.wav,Neutral,0,66.mp3,4.044,train
+seg_000150.wav,Neutral,0,66.mp3,28.673,train
+seg_000151.wav,Hate speech,1,67.mp3,7.974,train
+seg_000152.wav,Hate speech,1,67.mp3,3.571,train
+seg_000153.wav,Neutral,0,67.mp3,2.738,train
+seg_000154.wav,Hate speech,1,68.mp3,2.007,train
+seg_000155.wav,Neutral,0,68.mp3,5.923,train
+seg_000156.wav,Neutral,0,68.mp3,23.987,train
+seg_000157.wav,Neutral,0,69.mp3,58.618,train
+seg_000158.wav,Hate speech,1,71.mp3,1.44,train
+seg_000159.wav,Neutral,0,71.mp3,43.041,train
+seg_000160.wav,Neutral,0,71.mp3,29.477,train
+seg_000161.wav,Offensive,1,72.mp3,3.406,train
+seg_000162.wav,Offensive,1,72.mp3,1.749,train
+seg_000163.wav,Neutral,0,72.mp3,64.895,train
+seg_000164.wav,Neutral,0,72.mp3,14.452,train
+seg_000165.wav,Neutral,0,72.mp3,5.339,train
+seg_000166.wav,Neutral,0,74.mp3,9.186,train
+seg_000167.wav,Hate speech,1,74.mp3,4.549,train
+seg_000168.wav,Hate speech,1,74.mp3,2.887,train
+seg_000169.wav,Neutral,0,74.mp3,44.705,train
+seg_000170.wav,Neutral,0,74.mp3,23.534,train
+seg_000171.wav,Hate speech,1,75.mp3,2.194,train
+seg_000172.wav,Hate speech,1,75.mp3,2.194,train
+seg_000173.wav,Neutral,0,75.mp3,5.341,train
+seg_000174.wav,Neutral,0,75.mp3,6.199,train
+seg_000175.wav,Hate speech,1,75.mp3,1.621,train
+seg_000176.wav,Hate speech,1,75.mp3,4.864,train
+seg_000177.wav,Neutral,0,75.mp3,5.818,train
+seg_000178.wav,Neutral,0,75.mp3,3.147,train
+seg_000179.wav,Hate speech,1,75.mp3,4.96,train
+seg_000180.wav,Hate speech,1,75.mp3,3.338,train
+seg_000181.wav,Hate speech,1,75.mp3,10.491,train
+seg_000182.wav,Neutral,0,75.mp3,6.009,train
+seg_000183.wav,Neutral,0,75.mp3,5.246,train
+seg_000184.wav,Neutral,0,75.mp3,6.772,train
+seg_000185.wav,Neutral,0,75.mp3,22.509,train
+seg_000186.wav,Hate speech,1,76.mp3,1.621,train
+seg_000187.wav,Neutral,0,76.mp3,44.953,train
+seg_000188.wav,Neutral,0,76.mp3,35.996,train
+seg_000192.wav,Neutral,0,78.mp3,23.314,train
+seg_000204.wav,Neutral,0,83.mp3,74.979,train
+seg_000206.wav,Neutral,0,86.mp3,44.287,train
+seg_000211.wav,Hate speech,1,91.mp3,2.334,train
+seg_000212.wav,Neutral,0,91.mp3,8.085,train
+seg_000213.wav,Neutral,0,91.mp3,26.256,train
+seg_000214.wav,Hate speech,1,91.mp3,3.751,train
+seg_000215.wav,Neutral,0,91.mp3,6.501,train
+seg_000216.wav,Neutral,0,91.mp3,33.257,train
+seg_000218.wav,Neutral,0,93.mp3,14.221,train
+seg_000221.wav,Neutral,0,96.mp3,36.044,train
+seg_000236.wav,Neutral,0,100.mp3,29.747,train
+seg_000237.wav,Neutral,0,102.mp3,20.521,train
+seg_000238.wav,Neutral,0,103.mp3,34.529,train
+seg_000239.wav,Neutral,0,104.mp3,20.442,train
+seg_000240.wav,Neutral,0,106.mp3,71.98,train
+seg_000241.wav,Neutral,0,108.mp3,42.482,train
+seg_000242.wav,Neutral,0,109.mp3,23.034,train
+seg_000248.wav,Neutral,0,116.mp3,77.77,train
+seg_000249.wav,Hate speech,1,117.mp3,3.315,train
+seg_000250.wav,Hate speech,1,117.mp3,2.411,train
+seg_000251.wav,Hate speech,1,117.mp3,2.694,train
+seg_000252.wav,Neutral,0,117.mp3,1.051,train
+seg_000253.wav,Neutral,0,117.mp3,2.867,train
+seg_000254.wav,Neutral,0,117.mp3,3.056,train
+seg_000255.wav,Hate speech,1,117.mp3,1.178,train
+seg_000256.wav,Neutral,0,117.mp3,14.333,train
+seg_000257.wav,Hate speech,1,117.mp3,1.002,train
+seg_000258.wav,Neutral,0,117.mp3,9.336,train
+seg_000259.wav,Hate speech,1,117.mp3,1.513,train
+seg_000260.wav,Neutral,0,117.mp3,37.874,train
+seg_000261.wav,Hate speech,1,117.mp3,1.607,train
+seg_000262.wav,Neutral,0,117.mp3,8.238,train
+seg_000263.wav,Neutral,0,117.mp3,6.329,train
+seg_000264.wav,Neutral,0,124.mp3,70.113,train
+seg_000265.wav,Neutral,0,125.mp3,119.394,train
+seg_000266.wav,Hate speech,1,125.mp3,5.77,train
+seg_000267.wav,Hate speech,1,125.mp3,4.143,train
+seg_000268.wav,Neutral,0,125.mp3,2.663,train
+seg_000269.wav,Neutral,0,125.mp3,10.948,train
+seg_000270.wav,Hate speech,1,126.mp3,6.978,train
+seg_000271.wav,Neutral,0,127.mp3,87.844,train
+seg_000272.wav,Hate speech,1,127.mp3,2.819,train
+seg_000276.wav,Neutral,0,129.mp3,10.45,train
+seg_000277.wav,Neutral,0,130.mp3,10.164,train
+seg_000278.wav,Neutral,0,131.mp3,95.675,train
+seg_000287.wav,Neutral,0,139.mp3,47.163,train
+seg_000288.wav,Neutral,0,142.mp3,56.206,train
+seg_000289.wav,Neutral,0,143.mp3,28.208,train
+seg_000290.wav,Neutral,0,145.mp3,76.85,train
+seg_000291.wav,Neutral,0,146.mp3,65.142,train
+seg_000292.wav,Hate speech,1,146.mp3,1.434,train
+seg_000293.wav,Neutral,0,147.mp3,75.311,train
+seg_000295.wav,Neutral,0,150.mp3,62.294,train
+seg_000007.wav,Neutral,0,2.mp3,33.322,validation
+seg_000125.wav,Neutral,0,56.mp3,117.01,validation
+seg_000126.wav,Hate speech,1,56.mp3,4.479,validation
+seg_000127.wav,Hate speech,1,56.mp3,5.179,validation
+seg_000128.wav,Hate speech,1,56.mp3,6.578,validation
+seg_000129.wav,Neutral,0,56.mp3,7.698,validation
+seg_000132.wav,Neutral,0,59.mp3,41.774,validation
+seg_000133.wav,Neutral,0,61.mp3,33.344,validation
+seg_000134.wav,Offensive,1,61.mp3,1.603,validation
+seg_000135.wav,Hate speech,1,61.mp3,2.725,validation
+seg_000136.wav,Neutral,0,61.mp3,3.206,validation
+seg_000137.wav,Neutral,0,61.mp3,36.951,validation
+seg_000189.wav,Hate speech,1,77.mp3,1.315,validation
+seg_000190.wav,Neutral,0,77.mp3,6.87,validation
+seg_000191.wav,Neutral,0,77.mp3,23.733,validation
+seg_000205.wav,Neutral,0,85.mp3,67.804,validation
+seg_000210.wav,Neutral,0,90.mp3,60.041,validation
+seg_000217.wav,Neutral,0,92.mp3,53.571,validation
+seg_000219.wav,Neutral,0,94.mp3,32.391,validation
+seg_000220.wav,Neutral,0,94.mp3,31.993,validation
+seg_000222.wav,Offensive,1,98.mp3,1.821,validation
+seg_000223.wav,Offensive,1,98.mp3,1.751,validation
+seg_000224.wav,Offensive,1,98.mp3,2.101,validation
+seg_000225.wav,Offensive,1,98.mp3,1.681,validation
+seg_000226.wav,Offensive,1,98.mp3,1.681,validation
+seg_000227.wav,Offensive,1,98.mp3,2.521,validation
+seg_000228.wav,Hate speech,1,98.mp3,2.942,validation
+seg_000229.wav,Neutral,0,98.mp3,7.074,validation
+seg_000230.wav,Neutral,0,98.mp3,5.183,validation
+seg_000231.wav,Neutral,0,98.mp3,3.362,validation
+seg_000232.wav,Neutral,0,98.mp3,4.903,validation
+seg_000233.wav,Neutral,0,98.mp3,6.724,validation
+seg_000234.wav,Neutral,0,98.mp3,15.619,validation
+seg_000235.wav,Neutral,0,98.mp3,10.436,validation
+seg_000243.wav,Neutral,0,110.mp3,5.172,validation
+seg_000244.wav,Hate speech,1,111.mp3,1.234,validation
+seg_000245.wav,Neutral,0,111.mp3,11.259,validation
+seg_000246.wav,Neutral,0,111.mp3,4.164,validation
+seg_000001.wav,Neutral,0,1.mp3,19.973,test
+seg_000002.wav,Hate speech,1,1.mp3,2.917,test
+seg_000003.wav,Neutral,0,1.mp3,3.585,test
+seg_000004.wav,Hate speech,1,1.mp3,0.719,test
+seg_000005.wav,Neutral,0,1.mp3,3.089,test
+seg_000006.wav,Neutral,0,1.mp3,20.296,test
+seg_000008.wav,Neutral,0,3.mp3,25.304,test
+seg_000021.wav,Hate speech,1,10.mp3,2.63,test
+seg_000022.wav,Neutral,0,10.mp3,33.828,test
+seg_000023.wav,Neutral,0,10.mp3,39.088,test
+seg_000028.wav,Neutral,0,13.mp3,44.686,test
+seg_000030.wav,Neutral,0,15.mp3,167.736,test
+seg_000059.wav,Neutral,0,29.mp3,73.214,test
+seg_000080.wav,Neutral,0,33.mp3,5.037,test
+seg_000088.wav,Hate speech,1,37.mp3,3.488,test
+seg_000089.wav,Hate speech,1,37.mp3,2.311,test
+seg_000090.wav,Offensive,1,37.mp3,3.307,test
+seg_000091.wav,Neutral,0,37.mp3,2.809,test
+seg_000092.wav,Neutral,0,37.mp3,16.944,test
+seg_000093.wav,Neutral,0,37.mp3,2.175,test
+seg_000094.wav,Neutral,0,37.mp3,6.569,test
+seg_000095.wav,Neutral,0,38.mp3,9.641,test
+seg_000108.wav,Neutral,0,48.mp3,62.407,test
+seg_000109.wav,Neutral,0,49.mp3,46.406,test
+seg_000110.wav,Hate speech,1,49.mp3,1.777,test
+seg_000114.wav,Neutral,0,51.mp3,67.365,test
+seg_000116.wav,Neutral,0,53.mp3,5.027,test
+seg_000193.wav,Hate speech,1,79.mp3,2.938,test
+seg_000194.wav,Neutral,0,79.mp3,3.305,test
+seg_000195.wav,Neutral,0,79.mp3,21.668,test
+seg_000196.wav,Hate speech,1,79.mp3,1.561,test
+seg_000197.wav,Hate speech,1,79.mp3,2.479,test
+seg_000198.wav,Hate speech,1,79.mp3,2.938,test
+seg_000199.wav,Neutral,0,79.mp3,8.538,test
+seg_000200.wav,Neutral,0,79.mp3,4.315,test
+seg_000201.wav,Hate speech,1,79.mp3,4.04,test
+seg_000202.wav,Neutral,0,79.mp3,9.732,test
+seg_000203.wav,Neutral,0,79.mp3,26.717,test
+seg_000207.wav,Neutral,0,87.mp3,75.47,test
+seg_000208.wav,Neutral,0,88.mp3,65.823,test
+seg_000209.wav,Neutral,0,89.mp3,42.749,test
+seg_000247.wav,Neutral,0,112.mp3,64.728,test
+seg_000273.wav,Hate speech,1,128.mp3,2.537,test
+seg_000274.wav,Neutral,0,128.mp3,3.806,test
+seg_000275.wav,Neutral,0,128.mp3,105.767,test
+seg_000279.wav,Neutral,0,133.mp3,74.239,test
+seg_000280.wav,Neutral,0,137.mp3,37.512,test
+seg_000281.wav,Hate speech,1,137.mp3,2.713,test
+seg_000282.wav,Neutral,0,137.mp3,5.968,test
+seg_000283.wav,Hate speech,1,137.mp3,2.093,test
+seg_000284.wav,Hate speech,1,137.mp3,3.255,test
+seg_000285.wav,Neutral,0,137.mp3,3.875,test
+seg_000286.wav,Neutral,0,137.mp3,19.454,test
+seg_000294.wav,Neutral,0,149.mp3,30.983,test
+seg_000296.wav,Offensive,1,152.mp3,1.007,test
+seg_000297.wav,Hate speech,1,152.mp3,2.37,test
+seg_000298.wav,Neutral,0,152.mp3,4.823,test
+seg_000299.wav,Neutral,0,152.mp3,0.732,test
+seg_000300.wav,Neutral,0,155.mp3,14.979,test

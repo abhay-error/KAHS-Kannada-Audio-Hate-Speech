@@ -1,0 +1,12 @@
+{
+    "model": "Random_Forest",
+    "accuracy": 0.8833333333333333,
+    "macro_precision": 0.8690476190476191,
+    "macro_recall": 0.8581514762516047,
+    "macro_f1": 0.8632367307066102,
+    "weighted_f1": 0.8824595680017367,
+    "neutral_f1": 0.9156626506024096,
+    "hate_speech_f1": 0.8108108108108109,
+    "training_time_seconds": 0.8653914928436279,
+    "inference_time_seconds": 0.08652305603027344
+}

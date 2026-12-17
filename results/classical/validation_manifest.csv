@@ -1,0 +1,25 @@
+file,label,source_mp3,start,end,duration,original_label,normalized_label,binary_label
+seg_000144.wav,Hate speech,66.mp3,22.908,25.752,2.844,Hate speech,hate speech,1
+seg_000026.wav,Neutral,11.mp3,25.144,32.718,7.574,Neutral,neutral,0
+seg_000277.wav,Neutral,130.mp3,0.031,10.195,10.164,Neutral,neutral,0
+seg_000210.wav,Neutral,90.mp3,0.309,60.35,60.041,Neutral,neutral,0
+seg_000099.wav,Neutral,42.mp3,0.096,79.948,79.852,Neutral,neutral,0
+seg_000080.wav,Neutral,33.mp3,0.0,5.037,5.037,Neutral,neutral,0
+seg_000291.wav,Neutral,146.mp3,0.137,65.278,65.142,Neutral,neutral,0
+seg_000281.wav,Hate speech,137.mp3,38.055,40.767,2.713,Hate speech,hate speech,1
+seg_000138.wav,Neutral,62.mp3,0.0,92.301,92.301,Neutral,neutral,0
+seg_000111.wav,Neutral,50.mp3,0.279,50.626,50.347,Neutral,neutral,0
+seg_000217.wav,Neutral,92.mp3,0.0,53.571,53.571,Neutral,neutral,0
+seg_000020.wav,Neutral,9.mp3,62.33,67.223,4.893,Neutral,neutral,0
+seg_000011.wav,Hate speech,5.mp3,41.871,47.113,5.242,Hate speech,hate speech,1
+seg_000052.wav,Hate speech,28.mp3,40.132,40.852,0.72,Hate speech,hate speech,1
+seg_000064.wav,Neutral,30.mp3,55.216,56.681,1.466,Neutral,neutral,0
+seg_000019.wav,Neutral,9.mp3,41.152,60.244,19.092,Neutral,neutral,0
+seg_000160.wav,Neutral,71.mp3,44.48,73.957,29.477,Neutral,neutral,0
+seg_000175.wav,Hate speech,75.mp3,20.029,21.651,1.621,Hate speech,hate speech,1
+seg_000117.wav,Hate speech,54.mp3,46.965,48.972,2.007,Hate speech,hate speech,1
+seg_000255.wav,Hate speech,117.mp3,29.874,31.051,1.178,Hate speech,hate speech,1
+seg_000014.wav,Neutral,5.mp3,22.603,41.734,19.131,Neutral,neutral,0
+seg_000234.wav,Neutral,98.mp3,36.632,52.251,15.619,Neutral,neutral,0
+seg_000116.wav,Neutral,53.mp3,0.016,5.043,5.027,Neutral,neutral,0
+seg_000127.wav,Hate speech,56.mp3,131.426,136.604,5.179,Hate speech,hate speech,1

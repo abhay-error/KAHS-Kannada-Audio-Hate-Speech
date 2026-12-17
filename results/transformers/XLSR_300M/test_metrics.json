@@ -1,0 +1,21 @@
+{
+  "val_loss": 0.4697749614715576,
+  "val_accuracy": 0.868421052631579,
+  "val_macro_f1": 0.8509803921568628,
+  "val_precision": 0.9090909090909091,
+  "val_recall": 0.7142857142857143,
+  "val_f1": 0.8,
+  "val_runtime": 1.151,
+  "val_samples_per_second": 33.016,
+  "val_steps_per_second": 16.508,
+  "epoch": 2.0,
+  "test_loss": 0.4589475095272064,
+  "test_accuracy": 0.864406779661017,
+  "test_macro_f1": 0.8284883720930232,
+  "test_precision": 0.8571428571428571,
+  "test_recall": 0.6666666666666666,
+  "test_f1": 0.75,
+  "test_runtime": 2.0282,
+  "test_samples_per_second": 29.09,
+  "test_steps_per_second": 14.791
+}

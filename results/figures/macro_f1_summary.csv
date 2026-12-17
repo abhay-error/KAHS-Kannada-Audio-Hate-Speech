@@ -1,0 +1,8 @@
+system,family,macro_f1,n_test
+SVM (RBF),Classical (frozen embeddings),0.825,56
+Random Forest,Classical (frozen embeddings),0.8371,56
+MLP,Classical (frozen embeddings),0.8733,56
+Wav2Vec2,Fine-tuned speech encoders,0.8115,57
+WavLM,Fine-tuned speech encoders,0.8636,57
+HuBERT,Fine-tuned speech encoders,0.8969,57
+XLS-R,Fine-tuned speech encoders,0.7779,57
